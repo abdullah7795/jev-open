@@ -1,5 +1,7 @@
 # jev-open
 
+Author: [Mohammed Abdullah](https://www.linkedin.com/in/mabdullah02/)
+
 A small open decision model: text, a question and up to 16 options in, one calibrated probability per option out, in a single forward pass. LoRA fine-tune of Gemma 3 1B. Model on Hugging Face: https://huggingface.co/abdullah7795/jev-open
 
 This is a baseline, not a competitor to Jev or OpenJev.
